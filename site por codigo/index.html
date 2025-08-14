@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>?paolla?</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" role="main">
+    <div class="hero">
+      <div class="text">
+        <h1>APERTE O BOTÃO</h1>
+        <p>(passei muita raiva tentando apertar esse trem)</p>
+      </div>
+      <div class="playground" id="playground" aria-label="Área do botão fujão">
+        <button id="fujao" class="fujao" aria-haspopup="dialog" title="Tente me pegar!">f1?</button>
+      </div>
+    </div>
+
+    <div id="message" class="message" role="dialog" aria-modal="true" aria-hidden="true">
+      <div class="bubble" id="bubble">
+        <div style="margin-top:8px">
+          Para sempre guardarei na memória o instante em que meus olhos encontraram os teus.
+        </div>
+        <!-- vídeo será inserido aqui via JS -->
+        <div id="videoContainer" style="margin-top:14px;"></div>
+        <button id="closeMsg" style="margin-top:12px;padding:8px 14px;border-radius:10px;border:none;font-weight:600;cursor:pointer">Fechar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
